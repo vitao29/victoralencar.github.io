@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>My Portfolio</title>
+</head>
+
+<body>
+    <div class="particulas"></div>
+
+    <nav class="navegacao">
+        <ul class="menu">
+
+            <li>
+                <a href="#inicio" class="menu-link">Inicio</a>
+            </li>
+
+            <li>
+                <a href="#sobre" class="menu-link">Sobre</a>
+            </li>
+
+            <li>
+                <a href="#projetos" class="menu-link">Projetos</a>
+            </li>
+
+            <li>
+                <a href="#contato" class="menu-link">Contato</a>
+            </li>
+
+        </ul>
+    </nav>
+
+    <main id="inicio" class="cabecalho">
+        <img src="./img/VICTOR.jpeg" alt="Foto de Victor Alencar" class="foto-perfil" />
+        <h1>Victor Alencar</h1>
+        <p class="cabecalho-sub">Transformando aprendizado em projetos reais na área de tecnologia!
+        </p>
+    </main>
+
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">Sobre Mim</h2>
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">
+                Olá seja bem vindo, vou explicar um pouco sobre mim.<br>Sou um profissional em transição de carreira
+                para a
+                área de tecnologia, com foco em desenvolvimento e evolução contínua.<br><br>Não comecei na
+                tecnologia,
+                mas sempre trabalhei
+                resolvendo problema de verdade. Vim da manutenção
+                técnica, onde aprendi a pensar rápido, analisar falhas e não parar até encontrar solução. Hoje, trouxe
+                essa mesma mentalidade para o desenvolvimento.<br>Tenho construído projetos como interfaces, sistemas de
+                login e cadastro, etc... sempre buscando entender não só
+                “como funciona”, mas “por que funciona”. Estou em evolução constante rumo ao crescimento
+                constante.<br>Meu foco não é só aprender código, é saber usar ele pra criar algo que funcione de
+                verdade.
+
+            </p>
+        </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+        <h2 class="projetos-titulo">Meus Projetos</h2>
+
+        <div class="projetos-caixa">
+
+            <div class="projetos-card">
+                <img src="./img/IPHONE.jpeg" alt="Projeto 1" class="projetos-imagem" />
+                <div class="caixa-textos-projetos">
+                    <h3 class="info-projetos">Pagina da Apple</h3>
+                    <p class="paragrafo-projetos">Desenvolvimento de uma interface inspirada no site da Apple, com foco
+                        em design moderno, responsividade e experiência do usuário.</p>
+                </div>
+            </div>
+
+            <div class="projetos-card">
+                <img src="./img/LOGIN.jpeg" alt="Projeto 2" class="projetos-imagem" />
+                <div class="caixa-textos-projetos">
+                    <h3 class="info-projetos">Login de Entrada</h3>
+                    <p class="paragrafo-projetos">Desenvolvimento de uma interface de login, com foco em usabilidade e
+                        segurança.</p>
+                </div>
+            </div>
+
+            <div class="projetos-card">
+                <img src="./img/CADASTRO.jpeg" alt="Projeto 3" class="projetos-imagem" />
+                <div class="caixa-textos-projetos">
+                    <h3 class="info-projetos">Cadastro de Usuário</h3>
+                    <p class="paragrafo-projetos">Desenvolvimento de uma interface de cadastro de usuário, com foco em
+                        usabilidade e segurança.</p>
+                </div>
+            </div>
+
+            <div class="projetos-card">
+                <img src="./img/IMC.jpeg" alt="Projeto 3" class="projetos-imagem" />
+                <div class="caixa-textos-projetos">
+                    <h3 class="info-projetos">Calculadora de IMC</h3>
+                    <p class="paragrafo-projetos">Desenvolvimento de uma interface para cálculo do Índice de Massa
+                        Corporal, com foco em usabilidade e design responsivo.</p>
+                </div>
+            </div>
+
+            <div class="projetos-card">
+                <img src="./img/QR-CODE.jpeg" alt="Projeto 3" class="projetos-imagem" />
+                <div class="caixa-textos-projetos">
+                    <h3 class="info-projetos">Gerador de QR Code</h3>
+                    <p class="paragrafo-projetos">Desenvolvimento de uma interface para geração de códigos QR, com foco
+                        em usabilidade e design responsivo.</p>
+                </div>
+            </div>
+
+            <div class="projetos-card">
+                <img src="./img/TABUADA.jpeg" alt="Projeto 3" class="projetos-imagem" />
+                <div class="caixa-textos-projetos">
+                    <h3 class="info-projetos">Tabuada</h3>
+                    <p class="paragrafo-projetos">Desenvolvimento de uma interface para cálculo de tabuada, com foco em
+                        usabilidade e design responsivo.</p>
+                </div>
+            </div>
+
+            <div class="projetos-card">
+                <img src="./img/organizador de tarefa.jpeg" alt="Projeto 3" class="projetos-imagem" />
+                <div class="caixa-textos-projetos">
+                    <h3 class="info-projetos">Organizador de Tarefas</h3>
+                    <p class="paragrafo-projetos">Desenvolvimento de uma interface para organização de tarefas, com foco
+                        em
+                        usabilidade e design responsivo.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="contato" class="contato">
+        <h2 class="contato-titulo">Entre em Contato</h2>
+        <form class="formulario-contato" id="formulario" onsubmit="enviarwhats(event)">
+            <div class="grupo-form">
+                <input placeholder="Nome" class="campo-form" id="nome" required />
+            </div>
+            <div class="grupo-form">
+                <textarea class="campo-form" placeholder="Digite sua mensagem" rows="6" id="mensagem"
+                    required></textarea>
+            </div>
+            <button type="submit" class="botao-form">Enviar WhatsApp</button>
+        </form>
+    </section>
+
+    <script>
+        function enviarwhats(event) {
+            event.preventDefault();
+
+            const nome = document.getElementById('nome').value;
+            const mensagem = document.getElementById('mensagem').value;
+            const telefone = '5511977270836';
+
+            const texto = `Olá, meu nome é ${nome}, ${mensagem}`
+            const msgFormatada = encodeURIComponent(texto);
+
+            const url = `https://wa.me/${telefone}?text=${msgFormatada}`;
+
+            window.open(url, '_blank');
+
+        }
+    </script>
+
+</body>
+
+</html>
